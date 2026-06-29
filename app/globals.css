@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
-
 :root {
   --black: #0A0A0A;
   --card: #141414;
@@ -26,18 +24,18 @@ html {
 body {
   background-color: var(--black);
   color: var(--white);
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
 .font-display {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), 'Playfair Display', serif;
 }
 
 .font-mono {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains), 'JetBrains Mono', monospace;
 }
 
 .text-gold { color: var(--gold); }
@@ -66,7 +64,7 @@ body {
 
 /* Prose styles for blog */
 .prose-glow h1, .prose-glow h2, .prose-glow h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), 'Playfair Display', serif;
   color: var(--white);
   margin-top: 2rem;
   margin-bottom: 1rem;
